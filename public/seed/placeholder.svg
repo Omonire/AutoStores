@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#F5F1E8"/>
+  <rect x="40" y="40" width="720" height="520" rx="28" fill="#FFFFFF" stroke="#C6A66B" stroke-width="4"/>
+  <circle cx="400" cy="250" r="70" fill="#101B2D"/>
+  <path d="M378 268 396 220h8l18 48h-14l-3-9h-11l-3 9h-13Zm15-19h8l-4-12-4 12Z" fill="#C6A66B"/>
+  <text x="400" y="380" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-size="30" font-weight="700" fill="#101B2D">AutoStore</text>
+  <text x="400" y="418" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="18" fill="#64748B">Product image coming soon</text>
+</svg>
